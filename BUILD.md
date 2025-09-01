@@ -20,7 +20,7 @@ No external libraries are required, this project is designed to avoid third-part
 **Building just the engine**
 
    ```cmd
-   git clone https://github.com/kosper/cvas_engine.git
+   git clone https://github.com/kosper/cvas_engine
    cd cvas_engine
    cd build
    build.bat
@@ -29,7 +29,7 @@ No external libraries are required, this project is designed to avoid third-part
 **Building and running the Demo project**
 
   ```cmd
-   git clone https://github.com/kosper/cvas_engine.git
+   git clone https://github.com/kosper/cvas_engine
    cd cvas_engine
    cd demo
    build_all_run.bat
@@ -38,7 +38,7 @@ No external libraries are required, this project is designed to avoid third-part
 **Building and running a release build**
 
   ```cmd
-   git clone https://github.com/kosper/cvas_engine.git
+   git clone https://github.com/kosper/cvas_engine
    cd cvas_engine
    cd demo
    build_all_run.bat release
